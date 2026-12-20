@@ -2,6 +2,17 @@
 
 [![M8ven Score](https://m8ven.ai/badge/mcp/burnedikt-mstodo-mcp-iv8sc2?v=bfd0739e7c7a870b1a888d0217d51b8b)](https://m8ven.ai/mcp/burnedikt-mstodo-mcp-iv8sc2?s=readme)
 
+> [!WARNING]
+> **Development is discontinued and this repository is archived.** Microsoft
+> [announced](https://techcommunity.microsoft.com/blog/plannerblog/introducing-unified-tasks-and-plans-for-copilot-and-microsoft-365/4573958)
+> on 18 November 2026 that the Microsoft To Do apps
+> [retire on June 30, 2027](https://support.microsoft.com/planner/to-do-to-planner).
+> Planner, the successor, is not available for personal Microsoft accounts,
+> which are the only accounts this project supports. The To Do service and its
+> APIs retire later, on dates Microsoft has yet to announce, so the code may
+> keep working until then, but it will not receive fixes. Export your data
+> before the retirement and move to another task manager.
+
 Microsoft To Do for a personal Microsoft account, through Microsoft Graph:
 
 - `mstodo-mcp`: a stdio [MCP](https://modelcontextprotocol.io) server with the
